@@ -9,9 +9,9 @@ tags:
 
 ## Hashed Passwords
 
-ORM stores users password in DB in hashing form. It supports next hash methods:  SHA, SSHA, SHA-256, SSHA-256, SHA-384, SSHA-384, SHA-512, SSHA-512 MD5, SMD5, CRYPT, CRYPT-MD5, CRYPT-SHA-256, CRYPT-SHA-512, CRYPT-BCRYPT $2a$, CRYPT-BCRYPT $2b$, PKCS5S2, ARGON2
+ORM stores users password in DB in hashing form. It supports next hash methods: SHA, SSHA, SHA-256, SSHA-256, SHA-384, SSHA-384, SHA-512, SSHA-512 MD5, SMD5, CRYPT, CRYPT-MD5, CRYPT-SHA-256, CRYPT-SHA-512, CRYPT-BCRYPT $2a$, CRYPT-BCRYPT $2b$, PKCS5S2, ARGON2
 
-Support additional hashing methods can be added with [Persistence Extension](../../script-catalog/persistence_extension/persistence/#persistence-script) script.
+Support additional hashing methods can be added with [Persistence Extension](../../script-catalog/persistence_extension/persistence.md#persistence-script) script.
 
 # Hash Password properties
 
@@ -44,6 +44,7 @@ $**type**$v=**version**$m=**memory**,t=**iterations**,p=**parallelism**$Base64Wi
 Here are samples of `secret` encoded passwords:
 
 1. With default values:
+
 ```
 {ARGON2}JGFyZ29uMmkkdj0xOSRtPTcxNjgsdD01LHA9MSRuSGZnL2JBZTRybEtNWS90ck9WNGdnJGJvWmgvcG9tVDJyR1dPV0pNRVp4KzlGa0dJWTVVbjhwTVk0Syt6L28rME0=
 ->
@@ -51,6 +52,7 @@ $argon2i$v=19$m=7168,t=5,p=1$nHfg/bAe4rlKMY/trOV4gg$boZh/pomT2rGWOWJMEZx+9FkGIY5
 ```
 
 2.  Override default setting with file `/etc/jans/conf/jans-sql.properties`
+
 ```
 # Argon 2 parameters
 password.method.argon2.type=2
